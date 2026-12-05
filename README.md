@@ -48,7 +48,7 @@
 ### Junior Backend Developer · EduBridge
 *21.04.2026 — настоящее время*
 
-- Разрабатываю backend образовательной платформы [edubridge.bond](https://edubridge.bond/) на NestJS.
+- Разрабатываю backend образовательной платформы [edubridge.bond](https://edubridge.bond/) на FAST Api.
 - Настраиваю CI/CD и развёртывание приложения на production-сервере.
 - Взаимодействую с frontend: интеграция с API, UI-компоненты и участие в проектировании интерфейса.
 
